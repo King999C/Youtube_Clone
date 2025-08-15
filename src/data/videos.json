@@ -1,0 +1,136 @@
+{
+  "videos": [
+      
+    {
+      "_id": "v1",
+      "title": "Getting started with React in 10 minutes",
+      "thumbnail": "https://i.ytimg.com/vi/Ke90Tje7VS0/hqdefault.jpg",
+      "channel": "Code Masters",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "1.2M views",
+      "uploaded": "2 days ago",
+      "category": "education",
+      "duration": "10:21",
+      "likes": "45K",
+      "description": "Learn React fundamentals quickly with this beginner-friendly tutorial"
+    },
+    {
+      "_id": "v2",
+      "title": "Building a YouTube Clone with React & Firebase",
+      "thumbnail": "https://i.ytimg.com/vi/FZ0cG47msEk/hqdefault.jpg",
+      "channel": "Web Dev Simplified",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "356K views",
+      "uploaded": "1 week ago",
+      "category": "tutorial",
+      "duration": "42:15",
+      "likes": "18K",
+      "description": "Complete walkthrough of building a YouTube UI clone with modern React hooks"
+    },
+    {
+      "_id": "v3",
+      "title": "JavaScript Array Methods You Need to Know",
+      "thumbnail": "https://i.ytimg.com/vi/R8rmfD9Y5-c/hqdefault.jpg",
+      "channel": "JavaScript Mastery",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKYcYswt_UhD7D0j6ddiQz6Gb8QqSJgwQ9L7i0E=s176-c-k-c0x00ffffff-no-rj",
+      "views": "892K views",
+      "uploaded": "3 months ago",
+      "category": "programming",
+      "duration": "15:42",
+      "likes": "32K",
+      "description": "Essential JavaScript array methods every developer should master"
+    },
+    {
+      "_id": "v4",
+      "title": "CSS Grid Layout Crash Course",
+      "thumbnail": "https://i.ytimg.com/vi/0xMQfnTU6oo/hqdefault.jpg",
+      "channel": "CSS Tricks",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "1.5M views",
+      "uploaded": "5 months ago",
+      "category": "web development",
+      "duration": "28:37",
+      "likes": "64K",
+      "description": "Complete guide to CSS Grid layout system with practical examples"
+    },
+    {
+      "_id": "v5",
+      "title": "Node.js Authentication Tutorial - JWT, Cookies & Sessions",
+      "thumbnail": "https://i.ytimg.com/vi/2jqok-WgelI/hqdefault.jpg",
+      "channel": "The Net Ninja",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "723K views",
+      "uploaded": "2 weeks ago",
+      "category": "backend",
+      "duration": "36:45",
+      "likes": "29K",
+      "description": "Learn different authentication methods in Node.js applications"
+    },
+    {
+      "_id": "v6",
+      "title": "Python Django Full Course for Beginners",
+      "thumbnail": "https://i.ytimg.com/vi/F5mRW0jo-U4/hqdefault.jpg",
+      "channel": "Programming with Mosh",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "2.1M views",
+      "uploaded": "8 months ago",
+      "category": "python",
+      "duration": "6:12:07",
+      "likes": "98K",
+      "description": "Complete Django course from beginner to advanced concepts"
+    },
+    {
+      "_id": "v7",
+      "title": "Flutter UI Tutorial - Building a WhatsApp Clone",
+      "thumbnail": "https://i.ytimg.com/vi/HvLb5gdUfDE/hqdefault.jpg",
+      "channel": "Flutter Explained",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "412K views",
+      "uploaded": "3 days ago",
+      "category": "mobile",
+      "duration": "1:24:33",
+      "likes": "15K",
+      "description": "Step-by-step WhatsApp UI clone using Flutter framework"
+    },
+    {
+      "_id": "v8",
+      "title": "Data Structures and Algorithms in JavaScript",
+      "thumbnail": "https://i.ytimg.com/vi/t2CEgPsws3U/hqdefault.jpg",
+      "channel": "CS Dojo",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "1.8M views",
+      "uploaded": "1 year ago",
+      "category": "computer science",
+      "duration": "1:52:19",
+      "likes": "76K",
+      "description": "Essential data structures and algorithms implemented in JavaScript"
+    },
+    {
+      "_id": "v9",
+      "title": "Responsive Web Design Tutorial - Flexbox & CSS Grid",
+      "thumbnail": "https://i.ytimg.com/vi/srvUrASNj0s/hqdefault.jpg",
+      "channel": "DesignCourse",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "945K views",
+      "uploaded": "4 months ago",
+      "category": "web design",
+      "duration": "22:08",
+      "likes": "42K",
+      "description": "Modern responsive design techniques using Flexbox and CSS Grid"
+    },
+    {
+      "_id": "v10",
+      "title": "MERN Stack Authentication Tutorial",
+      "thumbnail": "https://i.ytimg.com/vi/4_ZiJGY5F38/hqdefault.jpg",
+      "channel": "Dev Ed",
+      "channelIcon": "https://yt3.googleusercontent.com/ytc/APkrFKZWeMCsx4Q9e_Hm6nhOOUQ3fv96QGUXiMr1-pPP=s176-c-k-c0x00ffffff-no-rj",
+      "views": "567K views",
+      "uploaded": "2 months ago",
+      "category": "fullstack",
+      "duration": "33:52",
+      "likes": "24K",
+      "description": "Complete authentication system with MERN stack (MongoDB, Express, React, Node)"
+    }
+
+  ]
+}

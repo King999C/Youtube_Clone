@@ -1,0 +1,1 @@
+export default function Shorts(){ return <div className='p-6'>Shorts page (mock)</div> }
